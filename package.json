@@ -9,7 +9,7 @@
     "DOM Testing Library",
     "testing"
   ],
-  "author": "Lukáš Mladý <lukas@close.com>",
+  "author": "Close Team <engineering@close.com>",
   "license": "MIT",
   "repository": "closeio/backbone-testing-library",
   "main": "dist/index.js",
